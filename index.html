@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sahara Finasav Machines – Online Math Contest</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Segoe UI, Arial, sans-serif;
+  background:url('pexels-yankrukov-8617758.jpg') no-repeat center center/cover;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.overlay{
+  background:rgba(0,0,0,0.6);
+  width:100%;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.container{
+  background:#ffffff;
+  max-width:520px;
+  width:95%;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.logo{
+  text-align:center;
+}
+.logo img{
+  max-width:120px;
+  margin-bottom:10px;
+}
+
+h2{
+  text-align:center;
+  color:#1e3a8a;
+  margin-bottom:5px;
+}
+
+.vision{
+  text-align:center;
+  font-size:14px;
+  color:#444;
+  margin-bottom:20px;
+}
+
+label{
+  display:block;
+  margin-top:12px;
+  font-weight:600;
+  color:#333;
+}
+
+input, select{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  border-radius:6px;
+  border:1px solid #ccc;
+  font-size:15px;
+}
+
+button{
+  width:100%;
+  margin-top:20px;
+  padding:12px;
+  background:#2563eb;
+  color:#fff;
+  font-size:16px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#1e40af;
+}
+
+.footer-note{
+  text-align:center;
+  margin-top:15px;
+  font-size:13px;
+  color:#555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="container">
+
+<div class="logo">
+  <img src="ChatGPT Image Feb 2, 2026, 05_04_03 PM.png" alt="Sahara Finasav Machines Logo">
+</div>
+
+<h2>Online Math Contest Registration</h2>
+
+<div class="vision">
+  Our vision is to help learners excel by testing their abilities and
+  building them from their strengths.
+</div>
+
+<form
+action="https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse"
+method="POST"
+target="hidden_iframe"
+id="regForm">
+
+<label>School Name (Write Individual if none)</label>
+<input type="text" name="entry.111111111" required>
+
+<label>Learner Full Name</label>
+<input type="text" name="entry.222222222" required>
+
+<label>Class / Grade</label>
+<select name="entry.333333333" required>
+  <option value="">-- Select Grade --</option>
+  <option value="Grade 6">Grade 6</option>
+  <option value="Grade 7">Grade 7</option>
+  <option value="Grade 8">Grade 8</option>
+  <option value="Grade 9">Grade 9</option>
+</select>
+
+<label>Parent Phone Number</label>
+<input type="tel" name="entry.444444444" required>
+
+<label>Parent Email Address</label>
+<input type="email" name="entry.555555555">
+
+<label>Participant Type</label>
+<select name="entry.666666666" required>
+  <option value="">-- Select --</option>
+  <option value="School">School</option>
+  <option value="Individual">Individual</option>
+</select>
+
+<label>County</label>
+<input type="text" name="entry.777777777" required>
+
+<button type="submit">Register Now</button>
+</form>
+
+<div class="footer-note">
+  Sahara Finasav Machines © Online Math Contest
+</div>
+
+</div>
+</div>
+
+<iframe name="hidden_iframe" style="display:none;"></iframe>
+
+<script>
+document.getElementById("regForm").addEventListener("submit", function(){
+  setTimeout(()=>{
+    alert("Registration submitted successfully!");
+    this.reset();
+  },600);
+});
+</script>
+
+</body>
+</html>
